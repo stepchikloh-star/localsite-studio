@@ -1,0 +1,74 @@
+[
+  {
+    "id": "original",
+    "name": "Original Green",
+    "series": "Original",
+    "color": "#8cff24",
+    "rgb": "140,255,36",
+    "tag": "Классическая линейка",
+    "taste": "Оригинальный вкус",
+    "desc": "Знакомая чёрная банка с зелёной эмблемой. Классический представитель линейки Monster Energy.",
+    "src": "https://www.monsterenergy.com/en-us/energy-drinks/",
+    "imgsrc": "https://www.citypng.com/photo/13689/hd-monster-energy-drink-can-png"
+  },
+  {
+    "id": "ultra",
+    "name": "Zero Ultra",
+    "series": "Ultra",
+    "color": "#d9f7ff",
+    "rgb": "217,247,255",
+    "tag": "Без сахара",
+    "taste": "Лёгкие цитрусовые ноты",
+    "desc": "Белый Monster из линейки Ultra. Лёгкий цитрусовый профиль и оформление с серебристым рельефным рисунком.",
+    "src": "https://www.monsterenergy.com/en-us/energy-drinks/zero-sugar/",
+    "imgsrc": "https://www.pngitem.com/middle/bbowTh_monster-energy-can-png-vector-clipart-psd-monster/"
+  },
+  {
+    "id": "mango",
+    "name": "Mango Loco",
+    "series": "Juice",
+    "color": "#20dfff",
+    "rgb": "32,223,255",
+    "tag": "Фруктовая линейка",
+    "taste": "Манго и тропические фрукты",
+    "desc": "Яркая синяя банка с оранжевой эмблемой и фруктовым вкусом манго. Представитель серии Juice Monster.",
+    "src": "https://www.monsterenergy.com/en-us/energy-drinks/juice-monster/",
+    "imgsrc": "https://www.gianttiger.com/fr/products/monster-energy-punch-mango-loco-energy-drink-473-ml-7"
+  },
+  {
+    "id": "pipeline",
+    "name": "Pipeline Punch",
+    "series": "Juice",
+    "color": "#ff4b95",
+    "rgb": "255,75,149",
+    "tag": "Фруктовая линейка",
+    "taste": "Маракуйя, апельсин, гуава",
+    "desc": "Розовая банка с тропическим фруктовым профилем. Входит в семейство Juice Monster.",
+    "src": "https://www.monsterenergy.com/en-af/",
+    "imgsrc": "https://www.bestinfood.shop/DPG-Monster-Energy-Pipeline-Punch-Dose-12x-500ml"
+  },
+  {
+    "id": "paradise",
+    "name": "Ultra Paradise",
+    "series": "Ultra",
+    "color": "#9bff54",
+    "rgb": "155,255,84",
+    "tag": "Без сахара",
+    "taste": "Киви, лайм и огуречные ноты",
+    "desc": "Зелёный представитель Ultra с освежающим фруктовым профилем и характерным узорным дизайном банки.",
+    "src": "https://www.monsterenergy.com/en-us/energy-drinks/zero-sugar/",
+    "imgsrc": "https://www.unicat-candy.de/Monster-Energy-Ultra-Paradise-500ml"
+  },
+  {
+    "id": "strawberry",
+    "name": "Ultra Strawberry Dreams",
+    "series": "Ultra",
+    "color": "#ff84bd",
+    "rgb": "255,132,189",
+    "tag": "Без сахара",
+    "taste": "Сладкая клубника с кислинкой",
+    "desc": "Розовый Monster Ultra с клубничным вкусом. Серия Ultra без сахара, с детализированным рисунком на упаковке.",
+    "src": "https://www.monsterenergy.com/en-us/energy-drinks/zero-sugar/ultra-strawberry-dreams/",
+    "imgsrc": "https://www.instacart.ca/products/28783439-monster-energy-ultra-strawberry-dreams-energy-drink-16-00-fl-oz"
+  }
+]
