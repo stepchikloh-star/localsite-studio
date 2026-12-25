@@ -53,3 +53,8 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);
 .photo-slider .compare-line span{width:49px;height:49px;border:2px solid #fbe0c0;box-shadow:0 3px 15px #0006}
 .photo-slider .comparison-caption{bottom:15px;left:15px;right:auto}
 @media(max-width:760px){.photo-slider{aspect-ratio:4/3;min-height:240px}.photo-slider .slider-label{top:9px;font-size:11px;padding:5px 9px}.photo-slider .slider-before{left:9px}.photo-slider .slider-after{right:9px}.photo-slider .comparison-caption{left:8px;bottom:8px;font-size:10px;max-width:85%}.photo-slider .compare-line span{width:39px;height:39px}}
+
+/* Exactly aligned, photo-real demo images keep the vehicle and background fixed. */
+.photo-slider{aspect-ratio:3/2;max-height:none;max-width:1120px;margin-inline:auto}
+.photo-slider .comparison-image.before img,.photo-slider .comparison-image.after img{object-position:center center}
+@media(max-width:760px){.photo-slider{aspect-ratio:4/3;min-height:230px}}
