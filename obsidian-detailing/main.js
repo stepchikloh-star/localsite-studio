@@ -1,8 +1,3 @@
-document.querySelectorAll('[data-compare]').forEach(el=>{
-  const range=el.querySelector('input[type=range]');
-  function update(){el.style.setProperty('--split',range.value+'%')}
-  range.addEventListener('input',update);update();
-});
 const form=document.querySelector('#estimate');
 if(form){
   const options=[...form.querySelectorAll('[name=service]')],type=document.querySelector('#car-type');

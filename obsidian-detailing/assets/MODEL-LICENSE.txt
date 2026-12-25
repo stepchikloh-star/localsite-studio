@@ -1,5 +1,0 @@
-Car Concept — Eric Chadwick, © 2024 Darmstadt Graphics Group GmbH.
-Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/
-Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
-© 2015 Khronos Group (Khronos logo); © 2017 Khronos Group (3D Commerce logo).
-Model unchanged; lighting, material settings and rendered views adapted for demonstration.
