@@ -37,3 +37,19 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);
 .photo-badge.accent{color:var(--accent);border-color:#aa7146}
 .photo-credit{margin:12px 0 0;line-height:1.6}.photo-credit a{text-decoration:underline;text-underline-offset:2px;color:var(--accent)}
 @media(max-width:760px){.photo-stage{padding:24px 0 20px}.photo-frame{aspect-ratio:1.45}.photo-comparison{gap:9px}.photo-comparison figcaption{padding:10px;flex-direction:column;gap:3px}.photo-comparison figure>a{aspect-ratio:1.02}.photo-badge{top:8px;left:8px;padding:4px 8px}.photo-comparison figcaption span{font-size:10px}.photo-credit{font-size:11px}}
+
+/* Draggable real-photo comparison. */
+.photo-slider{height:auto;aspect-ratio:16/9;min-height:290px;max-height:620px}
+.photo-slider .comparison-image{display:block}
+.photo-slider .comparison-image img{object-fit:cover;filter:none;display:block;object-position:center}
+.photo-slider .comparison-image.before img{object-position:center 55%}
+.photo-slider input{appearance:none;-webkit-appearance:none;background:transparent;outline:0;touch-action:pan-y}
+.photo-slider input::-webkit-slider-runnable-track{height:100%;background:transparent}
+.photo-slider input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:1px;height:100%;border:0;background:transparent}
+.photo-slider input::-moz-range-track{height:100%;background:transparent}
+.photo-slider input::-moz-range-thumb{width:1px;height:100%;border:0;background:transparent}
+.photo-slider .slider-label{position:absolute;top:17px;padding:7px 13px;border:1px solid #626b71;font-size:13px;font-weight:800;letter-spacing:.1em;background:#0b0e11df;z-index:3;pointer-events:none}
+.photo-slider .slider-before{left:17px}.photo-slider .slider-after{right:17px;color:var(--accent);border-color:#aa7146}
+.photo-slider .compare-line span{width:49px;height:49px;border:2px solid #fbe0c0;box-shadow:0 3px 15px #0006}
+.photo-slider .comparison-caption{bottom:15px;left:15px;right:auto}
+@media(max-width:760px){.photo-slider{aspect-ratio:4/3;min-height:240px}.photo-slider .slider-label{top:9px;font-size:11px;padding:5px 9px}.photo-slider .slider-before{left:9px}.photo-slider .slider-after{right:9px}.photo-slider .comparison-caption{left:8px;bottom:8px;font-size:10px;max-width:85%}.photo-slider .compare-line span{width:39px;height:39px}}
